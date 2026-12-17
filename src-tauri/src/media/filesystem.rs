@@ -267,7 +267,7 @@ fn scan_content_tree(tree_uri: &str, folder_based: bool) -> Result<Vec<Playlist>
         let key = if folder_path.is_empty() {
             root_name.clone()
         } else {
-            folder_path.clone()
+            folder_path
         };
         if !grouped.contains_key(&key) {
             order.push(key.clone());

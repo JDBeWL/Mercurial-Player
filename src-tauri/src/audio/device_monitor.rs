@@ -170,7 +170,7 @@ fn monitor_device_changes(
                     "device-switch-required",
                     DeviceChangeEvent {
                         event_type: "device-switch-required".to_string(),
-                        device_name: Some(fallback_device.clone()),
+                        device_name: Some(fallback_device),
                     },
                 );
             } else {

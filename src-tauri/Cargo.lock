@@ -2813,7 +2813,7 @@ dependencies = [
 
 [[package]]
 name = "mercurial-player"
-version = "1.7.0"
+version = "1.7.1"
 dependencies = [
  "anyhow",
  "audioadapter-buffers 5.2.0",

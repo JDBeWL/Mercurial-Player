@@ -1,6 +1,7 @@
 dist
 node_modules
 src-tauri/target
+native/target
 src-tauri/Cargo.lock
 coverage
 pnpm-lock.yaml
