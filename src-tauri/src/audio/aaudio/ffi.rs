@@ -21,9 +21,16 @@ pub type aaudio_format_t = i32;
 pub type aaudio_performance_mode_t = i32;
 pub type aaudio_data_callback_result_t = i32;
 
-/// AAudio 的不透明句柄（用空枚举保证不可实例化）
-pub enum AAudioStreamStruct {}
-pub enum AAudioStreamBuilderStruct {}
+/// 流和构建器均由 AAudio 管理，Rust 端仅通过指针访问。
+#[repr(C)]
+pub struct AAudioStreamStruct {
+    _private: [u8; 0],
+}
+
+#[repr(C)]
+pub struct AAudioStreamBuilderStruct {
+    _private: [u8; 0],
+}
 
 pub type AAudioStream = *mut AAudioStreamStruct;
 pub type AAudioStreamBuilder = *mut AAudioStreamBuilderStruct;
